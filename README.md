@@ -15,7 +15,7 @@ Beacon is an AI-powered super agent designed to empower Last Mile Delivery Assoc
 - 🔍 **RCA Agent** - Root Cause Analysis
 - 🎮 **Mission Control** - Operations Dashboard
 - 🔬 **One Defect Platform** - Defect Tracking
-- 💫 **Pixie Apps** - Advanced Analytics
+- 💫 **Pixie - Insights AI** - Advanced Analytics
 - ✨ **Submit Agent Request** - Request new AI agents
 
 ### Real-Time Metrics
